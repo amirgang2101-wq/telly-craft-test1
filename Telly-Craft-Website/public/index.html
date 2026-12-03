@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Telly Craft - Minecraft Java Server">
+  <title>Telly Craft | Minecraft Server</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">T</span><span>TELLY <b>CRAFT</b></span></a>
+<nav><a href="#home">خانه</a><a href="#modes">گیم‌مودها</a><a href="#store">فروشگاه</a><a href="#support">پشتیبانی</a></nav>
+<a class="admin-link" href="#admin">ورود مدیر</a></header>
+<main>
+<section class="hero" id="home"><div class="hero-glow"></div><div class="hero-content"><span class="eyebrow"><i></i> MINECRAFT JAVA SERVER</span>
+<h1>دنیای جدیدت<br><span>از اینجا شروع می‌شه</span></h1><p>به Telly Craft خوش اومدی؛ جایی برای رقابت، ماجراجویی و ساختن لحظه‌های فراموش‌نشدنی.</p>
+<div class="hero-actions"><a class="primary-btn" href="#modes">مشاهده گیم‌مودها <b>←</b></a><button class="ghost-btn" id="copyIp">کپی آدرس سرور</button></div>
+<div class="server-status"><span class="status-dot"></span><span>وضعیت سرور</span><strong>به‌زودی</strong></div></div>
+<div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="cube"><div class="cube-top"></div><div class="cube-front">T</div><div class="cube-side"></div></div><div class="floating-tag tag-one">⚔️ PVP</div><div class="floating-tag tag-two">⛏️ SURVIVE</div></div>
+</section>
+<section class="section" id="modes"><div class="section-heading"><span class="eyebrow">CHOOSE YOUR WORLD</span><h2>گیم‌مودهای <span>ما</span></h2><p>ماجراجویی بعدی خودت رو انتخاب کن.</p></div>
+<div class="mode-grid">
+<article class="mode-card"><div class="mode-icon">⚔️</div><h3>BedWars</h3><p>از تختت دفاع کن و رقیب‌هات رو شکست بده.</p><span class="mode-label">به‌زودی</span></article>
+<article class="mode-card"><div class="mode-icon">🛡️</div><h3>ModernBedWars</h3><p>تجربه‌ای متفاوت از نبردهای بدوارز.</p><span class="mode-label">به‌زودی</span></article>
+<article class="mode-card"><div class="mode-icon">🎯</div><h3>Practice</h3><p>مهارت‌های PvP خودت رو تقویت کن.</p><span class="mode-label">به‌زودی</span></article>
+<article class="mode-card"><div class="mode-icon">✨</div><h3>ModernPractice</h3><p>تمرین کن و به بهترین مبارز تبدیل شو.</p><span class="mode-label">به‌زودی</span></article>
+<article class="mode-card"><div class="mode-icon">🎮</div><h3>Arcade</h3><p>مینی‌گیم‌های متنوع و سرگرم‌کننده.</p><span class="mode-label">به‌زودی</span></article>
+<article class="mode-card coming"><div class="mode-icon">🚀</div><h3>Coming Soon</h3><p>دنیاهای تازه‌ای در راه هستند.</p><span class="mode-label">در راه است</span></article>
+</div></section>
+<section class="store-section" id="store"><div><span class="eyebrow">TELLY STORE</span><h2>فروشگاه سرور</h2><p>امکانات و آیتم‌های ویژه به‌زودی در دسترس قرار می‌گیرند.</p></div><div class="store-box"><span>🛒</span><strong>COMING SOON</strong><small>به‌زودی...</small></div></section>
+<section class="section support-section" id="support"><div class="section-heading"><span class="eyebrow">WE ARE HERE TO HELP</span><h2>تماس با <span>پشتیبان</span></h2><p>سؤالت رو برامون بفرست تا بررسی کنیم.</p></div>
+<form id="supportForm" class="support-form"><label>نام شما<input name="name" maxlength="80" required placeholder="نام خود را وارد کنید"></label><label>ایمیل<input name="email" type="email" maxlength="120" required placeholder="example@email.com"></label><label class="full">پیام شما<textarea name="message" rows="5" maxlength="2000" required placeholder="پیامت رو اینجا بنویس..."></textarea></label><button class="primary-btn" type="submit">ارسال پیام <b>←</b></button><p id="supportResult" class="form-result" aria-live="polite"></p></form></section>
+<section class="admin-section" id="admin"><div class="section-heading"><span class="eyebrow">PRIVATE AREA</span><h2>پنل <span>مدیریت</span></h2><p>این بخش فقط برای مدیر سایت است.</p></div>
+<div class="admin-box"><form id="loginForm"><label>نام کاربری<input name="username" required autocomplete="username" placeholder="نام کاربری مدیر"></label><label>رمز عبور<input name="password" type="password" required autocomplete="current-password" placeholder="رمز عبور"></label><button class="primary-btn" type="submit">ورود به پنل</button><p id="loginResult" class="form-result" aria-live="polite"></p></form>
+<div id="adminPanel" hidden><div class="admin-panel-head"><h3>پیام‌های پشتیبانی</h3><button id="logoutBtn" class="ghost-btn">خروج</button></div><div id="messagesList"></div></div></div></section>
+</main><footer><a class="brand" href="#home"><span class="brand-mark">T</span><span>TELLY <b>CRAFT</b></span></a><p>ساخته‌شده برای عاشقان Minecraft</p><small>© Telly Craft</small></footer>
+<script src="/app.js"></script></body></html>
